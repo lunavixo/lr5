@@ -1,0 +1,13 @@
+bin/
+obj/
+
+*.depend
+*.layout
+
+*.o
+*.obj
+*.exe
+
+settings.txt
+table.txt
+data.bin

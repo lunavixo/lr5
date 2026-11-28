@@ -8,6 +8,5 @@ obj/
 *.obj
 *.exe
 
-settings.txt
 table.txt
 data.bin

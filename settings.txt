@@ -1,0 +1,7 @@
+x_start=-100
+x_end=100
+delta=0
+points_count=20
+group_code=РС-зп61
+first_name=Назар
+last_name=Лотоцький
